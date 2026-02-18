@@ -1,0 +1,114 @@
+<!-- index.html - УПРОЩЕННАЯ ВЕРСИЯ -->
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>СТРЫКАЛО | инди-рок плеер</title>
+    
+    <style>
+        @font-face {
+            font-family: 'Raely';
+            src: url('fonts/RaelyDemoRegular.woff2') format('woff2'),
+                 url('fonts/RaelyDemoRegular.woff') format('woff');
+            font-weight: normal;
+            font-style: normal;
+        }
+    </style>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;700&family=Inter:wght@300;500;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Переключатель темы -->
+    <div class="theme-switch-wrapper">
+        <span class="theme-icon">☀️</span>
+        <label class="theme-switch">
+            <input type="checkbox" id="theme-toggle">
+            <span class="slider round"></span>
+        </label>
+        <span class="theme-icon">🌙</span>
+    </div>
+
+    <div class="tour-dates">На телефоне месседж — ты не приедешь, оу, переживу. Хай слабаки с разбитыми сердцами плачут, ну а я смеюсь!</div>
+    
+    <div class="container">
+        <div class="top-player-bar">
+            <div class="now-playing-mini">
+                <span class="now-label">[ сейчас играет ]</span>
+                <span class="now-track" id="now-playing">выбери трек</span>
+            </div>
+            <div class="top-controls">
+                <button id="shuffle-btn" class="shuffle-btn" title="перемешать">🔀</button>
+                <button id="prev-btn-top" class="top-btn" title="назад">⏮</button>
+                <button id="play-pause-btn-top" class="top-btn play-top">▶</button>
+                <button id="next-btn-top" class="top-btn" title="вперед">⏭</button>
+            </div>
+        </div>
+
+        <header class="indie-header">
+            <h1>ЭТО ЖЕ...<br>ВАЛЕНТИН<br>СТРЫКАЛО</h1>
+            <div class="header-decor">
+                <span class="decor-line"></span>
+                <span class="decor-text">Как бросить курить шмаль?</span>
+                <span class="decor-line"></span>
+            </div>
+        </header>
+
+        <main class="main-content">
+            <div class="playlist-section">
+                <ul id="track-list" class="track-list"></ul>
+            </div>
+
+            <div class="player-section">
+                <div class="player-card">
+                    <div class="progress-container">
+                        <span id="current-time" class="time">0:00</span>
+                        <div class="progress-wrapper">
+                            <input type="range" id="progress" value="0" min="0" step="1" class="progress-bar">
+                        </div>
+                        <span id="duration" class="time">0:00</span>
+                    </div>
+
+                    <div class="player-buttons">
+                        <button id="prev-btn" class="ctrl-btn">⏮</button>
+                        <button id="play-pause-btn" class="play-btn">▶ ПЛЕЙ</button>
+                        <button id="next-btn" class="ctrl-btn">⏭</button>
+                    </div>
+
+                    <div class="volume-box">
+                        <span class="volume-icon">🔊</span>
+                        <input type="range" id="volume-slider" min="0" max="1" step="0.01" value="0.7" class="volume-slider">
+                    </div>
+
+                    <!-- Контейнер для фото на всю ширину -->
+                    <div class="track-image-container" id="track-image-container">
+                        <div class="track-image-wrapper">
+                            <img id="track-image" src="" alt="обложка трека" style="display: none;">
+                            <div id="image-placeholder" class="image-placeholder">🎸</div>
+                        </div>
+                    </div>
+                    
+                    <!-- Простая подпись под фото -->
+                    <div class="track-image-caption" id="image-caption">
+                        обложка альбома
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <footer class="indie-footer">
+            <div class="footer-ticker">
+                <span>Вы ценникам злым не верьте. У вечной любьви нет смерти.</span>
+                <span>И нету весны краше, чем в городе грез нашем.</span>
+            </div>
+            <p class="footer-note">ух сука бляяяяя</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
